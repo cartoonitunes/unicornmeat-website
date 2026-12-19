@@ -1,4 +1,5 @@
 {
+  "git": { "deploymentEnabled": { "**": false, "master": true } },
   "cleanUrls": true,
   "headers": [
     {
