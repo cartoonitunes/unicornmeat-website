@@ -119,6 +119,7 @@ h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;margin:0;te
 .nav .logo img{width:38px;height:38px;border-radius:50%;border:2px solid #000}
 .nav a.l{color:#000;font-weight:700;text-decoration:none;padding:6px 9px;border-radius:8px;font-size:14.5px}
 .nav a.l:hover{background:#fff}
+@media (max-width:520px){.nav{flex-wrap:nowrap;gap:2px}.nav .logo span{display:none}.nav a.l{padding:6px 7px;font-size:14px}}
 
 .hero{padding:34px 0 10px;text-align:center;color:#fff}
 .hero .emoji{font-size:44px;letter-spacing:6px}
@@ -191,7 +192,7 @@ footer a{color:#fff}
 
 <div class="wrap">
 <nav class="nav" aria-label="Site">
-  <a class="logo" href="/"><img src="/assets/images/unicornmeat-logo-200x200.png" alt="Unicorn Meat logo" width="38" height="38">Unicorn Meat</a>
+  <a class="logo" href="/"><img src="/assets/images/unicornmeat-logo-200x200.png" alt="Unicorn Meat logo" width="38" height="38"><span>Unicorn Meat</span></a>
   <a class="l" href="/">Home</a>
   <a class="l" href="/swap">Swap</a>
   <a class="l" href="/grinder-association">Grinder</a>
