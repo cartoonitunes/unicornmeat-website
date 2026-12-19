@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Unicorn Meat Grinder Story: Ethereum's 2016 April Fools DAO, Playable | Unicorn Meat</title>
+<meta name="description" content="The full history of Unicorn Meat and the Unicorn Meat Grinder Association: avsa's 2016 Ethereum April Fools joke, Piper Merriam's DAO hijack, the 2017 raid, and the 2025 Meatiny. Play each chapter with the real on-chain mechanics.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://unicornmeateth.com/story">
+<meta name="theme-color" content="#005CE1">
+<link rel="icon" href="/assets/favicon.ico">
+<link rel="alternate" type="text/markdown" href="https://unicornmeateth.com/llms-full.txt" title="Plain text version of this story">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Unicorn Meat">
+<meta property="og:title" content="The Unicorn Meat Grinder Story, Playable">
+<meta property="og:description" content="Grind a unicorn, hijack the DAO as Piper, run the 2017 raid, pull off the Meatiny. Ethereum's first on-chain April Fools joke, told with receipts.">
+<meta property="og:url" content="https://unicornmeateth.com/story">
+<meta property="og:image" content="https://unicornmeateth.com/assets/images/pitch-deck-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Unicorn Meat, a historic Ethereum token from March 2016">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@UnicornMeatETH">
+<meta name="twitter:title" content="The Unicorn Meat Grinder Story, Playable">
+<meta name="twitter:description" content="Grind a unicorn, hijack the DAO as Piper, run the 2017 raid, pull off the Meatiny. Ethereum's first on-chain April Fools joke, told with receipts.">
+<meta name="twitter:image" content="https://unicornmeateth.com/assets/images/pitch-deck-og.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://unicornmeateth.com/story#article",
+      "headline": "The Unicorn Meat Grinder Story: Ethereum's 2016 April Fools DAO",
+      "description": "A sourced history of Unicorn Meat and the Unicorn Meat Grinder Association, from Alex Van de Sande's March 2016 launch through three takeovers of the DAO in 2016, 2017 and 2025.",
+      "url": "https://unicornmeateth.com/story",
+      "mainEntityOfPage": "https://unicornmeateth.com/story",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "inLanguage": "en",
+      "image": "https://unicornmeateth.com/assets/images/pitch-deck-og.png",
+      "author": {"@type": "Organization", "name": "Unicorn Meat", "url": "https://unicornmeateth.com"},
+      "publisher": {"@type": "Organization", "name": "Unicorn Meat", "url": "https://unicornmeateth.com", "logo": {"@type": "ImageObject", "url": "https://unicornmeateth.com/assets/images/unicornmeat-logo-200x200.png"}},
+      "about": [
+        {"@type": "Thing", "name": "Unicorn Meat", "sameAs": "https://etherscan.io/token/0xED6aC8de7c7CA7e3A22952e09C2a2A1232DDef9A"},
+        {"@type": "Thing", "name": "Unicorn Meat Grinder Association", "sameAs": "https://etherscan.io/address/0xc7e9dDd5358e08417b1C88ed6f1a73149BEeaa32"},
+        {"@type": "Person", "name": "Alex Van de Sande", "alternateName": "avsa"},
+        {"@type": "Person", "name": "Piper Merriam"},
+        {"@type": "Thing", "name": "Ethereum"}
+      ],
+      "citation": [
+        "https://gist.github.com/alexvandesande/eca0b87da89ab28fa50c",
+        "https://gist.github.com/alexvandesande/3abc9f741471e08a6356",
+        "https://x.com/ethereum/status/715821110722433024",
+        "https://x.com/pipermerriam/status/718546708641124353",
+        "https://www.reddit.com/r/ethereum/comments/4fhlx4/",
+        "https://etherscan.io/tx/0x1e00934847b71fce806f5bcfc06c5e7d23a0524cbca5890118b93d2d48d8ae4e",
+        "https://etherscan.io/tx/0x3711a1de064626c1ae689c36a6a5e0a8a0a3c87ffd26f1e89397ac5f46862c14"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Unicorn Meat", "item": "https://unicornmeateth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "The Story", "item": "https://unicornmeateth.com/story"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://unicornmeateth.com/story#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "What is Unicorn Meat?", "acceptedAnswer": {"@type": "Answer", "text": "Unicorn Meat is an Ethereum token created on March 24, 2016 by Alex Van de Sande (avsa) of the Ethereum Foundation. It was made by grinding Unicorns, the donation tokens of the Foundation Tip Jar, in a contract called the Unicorn Meat Grinder Association. It was announced as an April Fools joke on April 1, 2016, with real working contracts."}},
+        {"@type": "Question", "name": "Who created the Unicorn Meat Grinder?", "acceptedAnswer": {"@type": "Answer", "text": "Alex Van de Sande (avsa), designer of the Mist browser and Ethereum Wallet, wrote and deployed the Meat Conversion Calculator, the Unicorn Meat token and the Meat Grinders Association on March 24, 2016."}},
+        {"@type": "Question", "name": "Did Piper Merriam take 5 ETH from the Unicorn Meat Grinder?", "acceptedAnswer": {"@type": "Answer", "text": "No. On April 8, 2016 Piper Merriam took ownership of the Grinder DAO with a proposal titled \"Hijack the Meat Grinders Association\". That proposal moved 0 ETH. The 5 ETH that avsa had placed in the DAO stayed there until September 19, 2017, when a different, anonymous wallet claimed it with a proposal titled \"Revolution cost recouping & bounty\"."}},
+        {"@type": "Question", "name": "How many unicorns were ground into Unicorn Meat?", "acceptedAnswer": {"@type": "Answer", "text": "Eight unicorns were ground in 2016 by seven different wallets, producing 9,224.570 Unicorn Meat. The first grind, by avsa, paid 1,140.375 meat. The largest paid 1,611.111."}},
+        {"@type": "Question", "name": "How many times was the Unicorn Meat Grinder DAO taken over?", "acceptedAnswer": {"@type": "Answer", "text": "Three times, each by passing an unopposed proposal: Piper Merriam took ownership in April 2016, an anonymous wallet took the DAO's 9 unicorns and 5 ETH in September 2017, and webtrue.eth took control in July 2025, minted a fixed supply of 100 million and renounced the contract."}},
+        {"@type": "Question", "name": "Was the Unicorn Meat Grinder the first quadratic voting DAO on Ethereum?", "acceptedAnswer": {"@type": "Answer", "text": "It is the earliest known one. The Grinder Association, live on mainnet in March 2016, weighted votes by the square root of what a voter paid, and counted each no vote four times. Later projects that claimed to be first with quadratic voting on Ethereum launched in 2017 or after."}},
+        {"@type": "Question", "name": "Did the Unicorn Meat Grinder play a role in The DAO hack?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, as a design. Three days after The DAO was hacked in June 2016, avsa proposed a refund contract for DAO token holders and described it as a simplified version of the unicorn meat grinder. On June 20, 2016 he tweeted that the Grinder he built for April Fools had turned out to be useful."}},
+        {"@type": "Question", "name": "Can Unicorn Meat still be minted?", "acceptedAnswer": {"@type": "Answer", "text": "No. After the July 2025 takeover, 100 million Unicorn Meat were minted and the token contract was renounced, so the supply is fixed. The token trades in wrapped form as w🍖."}}
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+@font-face{font-family:"Bilgres";src:url('/assets/fonts/bilgres/Bilgres.woff2') format('woff2'),url('/assets/fonts/bilgres/Bilgres.woff') format('woff');font-weight:700;font-display:swap}
+@font-face{font-family:"Aeonik Fono";src:url('/assets/fonts/aeonik-fono/AeonikFono-Regular.woff2') format('woff2'),url('/assets/fonts/aeonik-fono/AeonikFono-Regular.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:"Aeonik Fono";src:url('/assets/fonts/aeonik-fono/AeonikFono-Bold.woff2') format('woff2'),url('/assets/fonts/aeonik-fono/AeonikFono-Bold.woff') format('woff');font-weight:700;font-display:swap}
+:root{--blue:#005CE1;--blue-d:#004ab4;--sky:#99bef3;--yellow:#FFD200;--cream:#fff6cc;--pink:#ff4fa3;--pink-d:#d81b78;--ink:#000;--white:#fff;--mint:#7dffc8;
+--display:"Bilgres","Arial Black",Impact,sans-serif;--body:"Aeonik Fono",ui-monospace,"SFMono-Regular",Menlo,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--blue);color:var(--ink);font:400 17px/1.55 var(--body);overflow-x:hidden}
+a{color:var(--blue-d);text-decoration:underline;text-underline-offset:2px}
+button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.wrap{max-width:780px;margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+.stroke{color:var(--yellow);-webkit-text-stroke:1.5px #000;text-shadow:3px 3px 0 #000}
+.card{background:var(--cream);border:2px solid #000;box-shadow:5px 5px 0 #000;padding:20px 18px;margin:0 0 28px;position:relative}
+.card.w{background:#fff}
+.tilt-l{transform:rotate(-.6deg)}.tilt-r{transform:rotate(.6deg)}
+.btn{display:inline-block;background:var(--yellow);border:2px solid #000;box-shadow:3px 3px 0 #000;padding:11px 16px;font-weight:700;border-radius:10px;text-decoration:none;color:#000;transition:transform .08s,box-shadow .08s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 #000}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #000}
+.btn.pink{background:var(--pink);color:#fff}.btn.white{background:#fff}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.mono{font-variant-numeric:tabular-nums}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.top{background:linear-gradient(90deg,var(--pink-d),var(--pink));border-bottom:2px solid #000;color:#fff;font-weight:700;font-size:14px;text-align:center;padding:8px 12px}
+.top a{color:#fff}
+.nav{background:var(--sky);border:2px solid #000;box-shadow:4px 4px 0 #000;border-radius:14px;margin:14px auto 0;display:flex;align-items:center;gap:6px;padding:8px 10px;flex-wrap:wrap}
+.nav .logo{display:flex;align-items:center;gap:8px;font-family:var(--display);text-decoration:none;color:#000;font-size:18px;margin-right:auto}
+.nav .logo img{width:38px;height:38px;border-radius:50%;border:2px solid #000}
+.nav a.l{color:#000;font-weight:700;text-decoration:none;padding:6px 9px;border-radius:8px;font-size:14.5px}
+.nav a.l:hover{background:#fff}
+
+.hero{padding:34px 0 10px;text-align:center;color:#fff}
+.hero .emoji{font-size:44px;letter-spacing:6px}
+.hero h1{font-size:clamp(40px,11vw,78px);margin:8px 0 14px}
+.hero p.lead{max-width:60ch;margin:0 auto 18px;font-size:18px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 6px;text-align:center}
+.facts div{background:var(--cream);color:#000;border:2px solid #000;box-shadow:4px 4px 0 #000;padding:12px 6px}
+.facts dt{font-size:12.5px;order:2}.facts dd{margin:0;font:700 26px/1 var(--display);color:var(--pink-d)}
+.facts div{display:flex;flex-direction:column;gap:4px}
+
+.hud{position:sticky;top:8px;z-index:20;background:#fff;border:2px solid #000;box-shadow:4px 4px 0 #000;border-radius:14px;padding:8px 12px;display:flex;align-items:center;gap:10px;margin:18px 0 26px;font-size:14px;font-weight:700}
+.hud .badges{display:flex;gap:6px;margin-left:auto}
+.badge{width:34px;height:34px;border:2px solid #000;border-radius:50%;display:grid;place-items:center;background:#ddd;filter:grayscale(1);opacity:.55;font-size:17px}
+.badge.on{background:var(--yellow);filter:none;opacity:1;animation:pop .5s}
+@keyframes pop{0%{transform:scale(.4)}70%{transform:scale(1.3)}100%{transform:none}}
+
+.sec-h{font-size:clamp(34px,9vw,56px);text-align:center;margin:36px 0 22px}
+.chap .num{display:inline-block;background:#000;color:var(--yellow);font-weight:700;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;margin-bottom:10px}
+.chap h2{font-size:clamp(28px,7.5vw,40px);margin-bottom:10px}
+.chap p{margin:0 0 12px}
+.chap ul{margin:0 0 12px;padding-left:20px}.chap li{margin-bottom:6px}
+.chap blockquote{margin:14px 0;padding:10px 14px;border-left:6px solid var(--pink);background:#fff;font-weight:700;font-size:19px}
+.chap blockquote cite{display:block;font-weight:400;font-size:13.5px;font-style:normal;margin-top:4px}
+details.rcpt{border-top:2px dashed #000;margin-top:12px;padding-top:10px;font-size:13.5px}
+details.rcpt summary{font-weight:700;cursor:pointer}
+details.rcpt ul{list-style:none;padding:0;margin:8px 0 0}
+details.rcpt li{overflow-wrap:anywhere;margin-bottom:5px}
+
+.game{background:#fff;border:2px solid #000;box-shadow:5px 5px 0 var(--pink-d);border-radius:14px;padding:16px;margin:16px 0 4px}
+.game .tag{display:inline-block;background:var(--pink);color:#fff;font-weight:700;font-size:12px;letter-spacing:.08em;padding:3px 8px;border:2px solid #000;border-radius:99px;margin-bottom:8px}
+.game h3{font-size:24px;margin-bottom:6px}
+.game .say{min-height:3.2em;margin:8px 0 12px}
+.game .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.game .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0;font-size:13px;text-align:center}
+.game .stats div{border:2px solid #000;border-radius:8px;padding:6px 2px;background:var(--cream)}
+.game .stats b{display:block;font-size:17px}
+.game input[type=text]{width:100%;border:2px solid #000;border-radius:8px;padding:9px;font:inherit;background:var(--cream)}
+.game input[type=range]{width:100%;accent-color:var(--pink-d)}
+.game label{font-weight:700;font-size:13.5px;display:block;margin:8px 0 4px}
+.game .log{font-size:13px;border-top:2px dashed #000;margin-top:12px;padding-top:8px;max-height:9.5em;overflow:auto}
+.game .log div::before{content:"> "}
+.bits{display:flex;gap:4px;justify-content:center;margin:10px 0}
+.bits i{width:24px;height:30px;border:2px solid #000;border-radius:5px;display:grid;place-items:center;font-style:normal;font-weight:700;background:#eee;font-size:14px}
+.bits i.one{background:var(--yellow)}
+.belt{font-size:46px;text-align:center;letter-spacing:10px;margin:4px 0}
+.belt.go .g{display:inline-block;animation:spin .9s linear}
+@keyframes spin{to{transform:rotate(360deg)}}
+.big{font:700 34px/1 var(--display);text-align:center;color:var(--pink-d);margin:6px 0}
+.win{display:block;background:var(--mint);border:2px solid #000;border-radius:10px;padding:10px 12px;font-weight:700;margin-top:10px}
+
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:2px solid #000;padding:7px 8px;text-align:left;vertical-align:top}
+th{background:var(--yellow)}
+.scroll{overflow-x:auto}
+td.n{text-align:right;white-space:nowrap}
+.you td{background:var(--mint);font-weight:700}
+
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:104px 1fr;gap:10px;padding:8px 0;border-bottom:2px dashed rgba(0,0,0,.35)}
+.tl time{font-weight:700;font-size:13.5px}
+.tl .yr{grid-column:1/-1;font:700 26px/1 var(--display);color:var(--pink-d);border:0;padding-top:16px}
+.faq h3{font-size:21px;margin:18px 0 6px}
+.faq p{margin:0}
+footer{color:#fff;text-align:center;padding:26px 0 60px;font-size:14px}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+<div class="top">🦄 Unicorn Meat is Ethereum's 2016 April Fools token. <a href="/">Back to unicornmeateth.com</a></div>
+
+<div class="wrap">
+<nav class="nav" aria-label="Site">
+  <a class="logo" href="/"><img src="/assets/images/unicornmeat-logo-200x200.png" alt="Unicorn Meat logo" width="38" height="38">Unicorn Meat</a>
+  <a class="l" href="/">Home</a>
+  <a class="l" href="/swap">Swap</a>
+  <a class="l" href="/grinder-association">Grinder</a>
+  <a class="l" href="/pitch-deck">Deck</a>
+</nav>
+</div>
+
+<main id="main-content">
+<header class="hero"><div class="wrap">
+  <div class="emoji" aria-hidden="true">🦄⚙️🍖</div>
+  <h1 class="stroke">The Great Unicorn Meat Grinder</h1>
+  <p class="lead">In March 2016, Ethereum Foundation designer Alex Van de Sande (avsa) built a machine that ground the Foundation's Unicorn tokens into a new token called Unicorn Meat, and handed it to a DAO with quadratic voting. It was announced as an April Fools joke. The contracts were real, and the DAO was taken over three times.</p>
+  <p><a class="btn" href="#chapter-2">▶ Play the history</a> <a class="btn white" href="#timeline">Read the timeline</a></p>
+  <dl class="facts">
+    <div><dd>8</dd><dt>unicorns ground in 2016</dt></div>
+    <div><dd>9,224.57</dd><dt>Unicorn Meat they made</dt></div>
+    <div><dd>3</dd><dt>takeovers of the DAO</dt></div>
+  </dl>
+</div></header>
+
+<div class="wrap">
+
+<div class="hud" id="hud" aria-live="polite">
+  <span id="hudText">Play 4 chapters to earn your place in the Hall of Fame</span>
+  <span class="badges" aria-label="Badges earned">
+    <span class="badge" id="b-grind" title="Unicorn Killer">🍖</span>
+    <span class="badge" id="b-hijack" title="Hijacker">👑</span>
+    <span class="badge" id="b-raid" title="Revolutionary">🚩</span>
+    <span class="badge" id="b-meatiny" title="Steward">🔥</span>
+  </span>
+</div>
+
+<article class="card chap tilt-l" id="chapter-1">
+  <span class="num">Chapter 1 · Winter 2015 to February 2016</span>
+  <h2>🦄 Invisible unicorns</h2>
+  <p>Through the winter of 2015, avsa built DAOs in public: a Mist D.A.O. that voted with MistCoin, a Dogecoin bounty DAO, a Blockchain Congress. On <time datetime="2016-02-11">February 11, 2016</time> that work became the Ethereum Foundation Tip Jar. Anyone who donated 2.014 ETH received one Unicorn, a token with zero decimals that cannot be split.</p>
+  <p>Four days later the Ethereum Wallet began showing Unicorns to every mainnet user. The donation page warned that unicorns are sometimes invisible, and people filed bug reports about unicorns appearing uninvited.</p>
+  <details class="rcpt"><summary>🧾 Receipts</summary><ul>
+    <li>Foundation Tip Jar: <a href="https://etherscan.io/address/0xfB6916095ca1df60bB79Ce92cE3Ea74c37c5d359">0xfB6916095ca1df60bB79Ce92cE3Ea74c37c5d359</a></li>
+    <li>Unicorns token: <a href="https://etherscan.io/token/0x89205A3A3b2A69De6Dbf7f01ED13B2108B2c43e7">0x89205A3A3b2A69De6Dbf7f01ED13B2108B2c43e7</a></li>
+    <li><a href="https://web.archive.org/web/20160405014834/ethereum.org/donate">ethereum.org/donate, archived April 2016</a></li>
+    <li><a href="https://github.com/ethereum/mist/issues/389">Mist issue #389</a>, a donor waiting on their unicorn, March 18, 2016</li>
+  </ul></details>
+</article>
+
+<article class="card chap tilt-r" id="chapter-2">
+  <span class="num">Chapter 2 · March 20 to 25, 2016</span>
+  <h2>⚙️ Five days in March</h2>
+  <p>The Grinder began on <time datetime="2016-03-20">March 20, 2016</time> as a copy of the ethereum.org token tutorial. By March 23 the working files were called "Meatgrinder" and "Unicorn Meat." avsa rehearsed on the Morden test network, including a Unicorn Killers Hall of Fame that never shipped.</p>
+  <p>On <time datetime="2016-03-24">March 24</time> he deployed three contracts in ten minutes: a Meat Conversion Calculator, the Unicorn Meat token, and the Meat Grinders Association. He ground the first unicorn himself for 1,140.375 meat, then made the Association its own owner. From then on, changing anything required winning a vote.</p>
+  <p>Each unicorn paid at least 1,000 meat, plus a luck bonus. The contract flipped ten coins using recent block hashes to build a number from 1 to 1,023, then paid 900 + 102,400 ÷ that number.</p>
+  <div class="game" id="g-grind">
+    <span class="tag">PLAY · YOU ARE A UNICORN HOLDER</span>
+    <h3>Grind a unicorn</h3>
+    <noscript><p>This mini game needs JavaScript. The story and all facts on this page do not.</p></noscript>
+  </div>
+  <details class="rcpt"><summary>🧾 Receipts</summary><ul>
+    <li><a href="https://gist.github.com/alexvandesande/3abc9f741471e08a6356">avsa's contract source gist</a>, 9 revisions from March 20 to 25, 2016</li>
+    <li>Meat Conversion Calculator: <a href="https://etherscan.io/address/0x4AB274FC3A81B300A0016b3805d9b94C81FA54d2">0x4AB274FC3A81B300A0016b3805d9b94C81FA54d2</a>, block 1,211,128</li>
+    <li>Unicorn Meat token: <a href="https://etherscan.io/token/0xED6aC8de7c7CA7e3A22952e09C2a2A1232DDef9A">0xED6aC8de7c7CA7e3A22952e09C2a2A1232DDef9A</a>, block 1,211,142</li>
+    <li>Meat Grinders Association: <a href="https://etherscan.io/address/0xc7e9dDd5358e08417b1C88ed6f1a73149BEeaa32">0xc7e9dDd5358e08417b1C88ed6f1a73149BEeaa32</a>, block 1,211,176</li>
+    <li>First grind: <a href="https://etherscan.io/tx/0xd4f62ab6acaba60529fe23c1c96b90902ce3846ae11e2d14a84b85502a09e5f3">tx 0xd4f62ab6…</a>, March 24, 2016, 23:10 UTC</li>
+  </ul></details>
+</article>
+
+<article class="card chap tilt-l" id="chapter-3">
+  <span class="num">Chapter 3 · March 25 to April 1, 2016</span>
+  <h2>🃏 The joke ships</h2>
+  <p>Proposal #0 opened the DAO with the words "Welcome to the Meat Grinders Association. Unicorns are welcome." It set a week of debate per proposal and made every no vote count as four. avsa then sent the Association 5 ETH of his own.</p>
+  <p>The Ethereum account announced it on <time datetime="2016-04-01">April 1, 2016</time>, the same day Vitalik Buterin's Lizardcoin post priced things in unicorns.</p>
+  <ul>
+    <li><strong>Quadratic voting, live on mainnet.</strong> A vote's weight grew with the square root of what the voter paid. Projects that later claimed to be first were more than a year behind.</li>
+    <li><strong>Openly bribable.</strong> The announcement joked that the Association "might take bribes." The code agreed: ETH sent with a vote made it count for more.</li>
+    <li><strong>Tokens into a contract in one step.</strong> The Grinder ran on approve-and-call, a pattern avsa had drafted a month earlier and that spread through early Ethereum tokens.</li>
+    <li><strong>One token becomes another.</strong> Unicorns went in and Unicorn Meat came out, an early on-chain token conversion.</li>
+  </ul>
+  <details class="rcpt"><summary>🧾 Receipts</summary><ul>
+    <li><a href="https://gist.github.com/alexvandesande/eca0b87da89ab28fa50c">"Announcing the Great Unicorn Meat Grinder"</a>, avsa's announcement</li>
+    <li>Proposal #0: <a href="https://etherscan.io/tx/0x4a599406f09d6217c8cee835993570b44616c38c5c69bb6e9debdf08469fb743">tx 0x4a599406…</a>, March 25, 2016</li>
+    <li>The 5 ETH: <a href="https://etherscan.io/tx/0x4d2ff192daefdf933cf10179ffd7544b4a83c6405f5cba4d8cbd9f116c4926af">tx 0x4d2ff192…</a>, March 25, 2016, 00:49 UTC</li>
+    <li><a href="https://x.com/ethereum/status/715821110722433024">@ethereum announcement tweet</a>, April 1, 2016</li>
+    <li><a href="https://news.ycombinator.com/item?id=11403410">Hacker News submission</a>, April 1, 2016</li>
+  </ul></details>
+</article>
+
+<article class="card chap tilt-r" id="chapter-4">
+  <span class="num">Chapter 4 · April 1 to 8, 2016</span>
+  <h2>👑 The Hijack</h2>
+  <p>On the evening of April 1, Ethereum developer Piper Merriam bought a single Unicorn from the Tip Jar. Nineteen minutes later he filed Proposal #1, titled exactly what it was: "Hijack the Meat Grinders Association." It asked the DAO to hand its ownership to him.</p>
+  <p>He voted for himself with a 4.7 million gas limit, which the weighting formula counted as a very loud yes. Nobody voted no. On <time datetime="2016-04-08">April 8, 2016</time> he executed it, and eleven minutes later he told the world.</p>
+  <blockquote>"Moooohahahahahahaha."<cite>Piper Merriam, April 8, 2016</cite></blockquote>
+  <p>Piper took the crown and nothing else. His proposal moved no ETH, and the 5 ETH stayed in the DAO.</p>
+  <p>avsa, back from vacation, posted to r/ethereum under the headline "A Coup has happened in this space while you were not paying attention." He mourned his worker's paradise for unicorn farmers and called it "treason of the worst form." In the comments he drew the lesson for every DAO since: set a large enough minimum quorum. Vitalik spotted the loophole in square-root voting at once and asked whether Piper would have to split his funds between ten accounts. Griff Green consoled the herd that "the Bigfoot DAO has yet to be built."</p>
+  <div class="game" id="g-hijack">
+    <span class="tag">PLAY · YOU ARE PIPER · APRIL 1, 2016</span>
+    <h3>Hijack the DAO</h3>
+    <noscript><p>This mini game needs JavaScript. The story and all facts on this page do not.</p></noscript>
+  </div>
+  <details class="rcpt"><summary>🧾 Receipts</summary><ul>
+    <li>Proposal #1: <a href="https://etherscan.io/tx/0xff421649f71a14648dc9876bfc45eee33fc26696500d3687d59cacd3b43b45af">tx 0xff421649…</a>, April 1, 2016, 22:09 UTC</li>
+    <li>Execution: <a href="https://etherscan.io/tx/0x1e00934847b71fce806f5bcfc06c5e7d23a0524cbca5890118b93d2d48d8ae4e">tx 0x1e00934847b7…</a>, April 8, 2016, 20:59 UTC. Value: 0 ETH</li>
+    <li><a href="https://x.com/pipermerriam/status/718546708641124353">Piper's tweet</a> and avsa's reply</li>
+    <li><a href="https://www.reddit.com/r/ethereum/comments/4fhlx4/">avsa's r/ethereum post</a>, with comments from Piper, Vitalik Buterin and Griff Green</li>
+  </ul></details>
+</article>
+
+<article class="card chap tilt-l" id="interlude">
+  <span class="num">Interlude · June 2016</span>
+  <h2>🛟 The joke gets a real job</h2>
+  <p>On <time datetime="2016-06-17">June 17, 2016</time> The DAO was hacked, and Ethereum faced its first real crisis. While the community argued about a hard fork, avsa looked for a way to return people's money without one.</p>
+  <p>His plan, posted to r/TheDao, was a refund contract: holders approve their DAO tokens, convert them, and receive ether plus a "DAO Badge of Honor" token. He described it as a simplified version of the unicorn meat grinder. Tokens in, something new out.</p>
+  <blockquote>"Who knew the Unicorn meat grinder I built for April's fool would be so useful?"<cite>avsa, June 20, 2016</cite></blockquote>
+  <details class="rcpt"><summary>🧾 Receipts</summary><ul>
+    <li><a href="https://gist.github.com/alexvandesande/9a7db3235dadc8ff9525f16a5415971d">Refund.js</a>, the DAORefund contract, June 2016</li>
+    <li><a href="https://gist.github.com/alexvandesande/919e0dd4c4ebe08d3a14e836b986d250">Token With Central Mint.js</a>, the Badge of Honor token, June 20, 2016</li>
+    <li>r/TheDao, u/avsa: "Let's talk about all the options to secure, recover and refund the current funds before we even start the debate on hard fork"</li>
+  </ul></details>
+</article>
+
+<article class="card chap tilt-r" id="chapter-5">
+  <span class="num">Chapter 5 · 2016 to early 2017</span>
+  <h2>🔧 Ground into the plumbing</h2>
+  <p>Six more unicorns went through the Grinder by the end of July 2016. Then the grinding stopped, but the Grinder kept turning up inside Ethereum's tools.</p>
+  <ul>
+    <li>Piper's 4byte.directory registered <code>grindUnicorns(uint256)</code> on July 10, 2016.</li>
+    <li>That September, the Mist wallet bundled the list, so the official Ethereum wallet could show "grindUnicorns" on its confirmation screen.</li>
+    <li>In February 2017 an early on-chain exchange, TokenTrader, linked the Grinder announcement to explain why nobody can sell half a unicorn.</li>
+  </ul>
+  <h3 style="font-size:22px;margin:14px 0 8px">Every grind of 2016</h3>
+  <div class="scroll"><table id="grinds">
+    <caption class="visually-hidden">All eight grinds of Unicorns into Unicorn Meat in 2016</caption>
+    <thead><tr><th>#</th><th>Date</th><th>Grinder</th><th>Meat</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><time datetime="2016-03-24">Mar 24</time></td><td>avsa</td><td class="n">1,140.375</td></tr>
+      <tr><td>2</td><td><time datetime="2016-04-01">Apr 1</time></td><td>0xbb101ae8…</td><td class="n">1,069.256</td></tr>
+      <tr><td>3</td><td><time datetime="2016-04-01">Apr 1</time></td><td>0x8394a052…</td><td class="n">1,120.689</td></tr>
+      <tr><td>4</td><td><time datetime="2016-04-02">Apr 2</time></td><td>0xca157f70… (a wallet contract)</td><td class="n">1,063.057</td></tr>
+      <tr><td>5</td><td><time datetime="2016-05-14">May 14</time></td><td>0xf7e13a39…</td><td class="n">1,611.111</td></tr>
+      <tr><td>6</td><td><time datetime="2016-05-28">May 28</time></td><td>0x374139a0…</td><td class="n">1,058.513</td></tr>
+      <tr><td>7</td><td><time datetime="2016-07-22">Jul 22</time></td><td>0xf0c06f09…</td><td class="n">1,128.062</td></tr>
+      <tr><td>8</td><td><time datetime="2016-07-31">Jul 31</time></td><td>0x374139a0… (again)</td><td class="n">1,033.507</td></tr>
+      <tr><th colspan="3">Total: 8 unicorns, 7 grinders</th><th class="n">9,224.570</th></tr>
+    </tbody>
+  </table></div>
+  <details class="rcpt"><summary>🧾 Receipts</summary><ul>
+    <li><a href="https://github.com/ethereum/mist/blob/581cd8ebad7683c75e24d77f615d9860e12ce1db/interface/client/lib/signatures.js#L3726">Mist signatures.js, line 3726</a>, September 14, 2016</li>
+    <li><a href="https://github.com/bokkypoobah/TokenTrader/commit/376cdb1feccc4fb613daff9d6b0130b70cc942ce">TokenTrader commit 376cdb1</a>, February 5, 2017</li>
+    <li><a href="https://github.com/ConsenSys/Tokens/pull/11">ConsenSys/Tokens pull request #11</a>, May 11, 2016</li>
+  </ul></details>
+</article>
+
+<article class="card chap tilt-l" id="chapter-6">
+  <span class="num">Chapter 6 · September 12 to 19, 2017</span>
+  <h2>🚩 The Revolution</h2>
+  <p>Seventeen months after the Hijack, a stranger arrived. This was a scavenger working through Ethereum's oldest contracts. On September 11, 2017 the wallet deployed a custom contract to beat a roulette casino from August 2015, and failed.</p>
+  <p>The next day it bought one Unicorn and filed two proposals half an hour apart: "Free the unicorns!" and "Revolution cost recouping &amp; bounty." Nobody opposed them. On <time datetime="2017-09-19">September 19, 2017</time> the wallet marched all 9 unicorns out of the Grinder and collected the 5 ETH avsa had left there in 2016.</p>
+  <p>The Hijack took the crown. The Revolution took the treasury. The wallet has never been identified.</p>
+  <div class="game" id="g-raid">
+    <span class="tag">PLAY · YOU ARE THE SCAVENGER · SEPTEMBER 2017</span>
+    <h3>Free the unicorns</h3>
+    <noscript><p>This mini game needs JavaScript. The story and all facts on this page do not.</p></noscript>
+  </div>
+  <details class="rcpt"><summary>🧾 Receipts</summary><ul>
+    <li>Wallet: <a href="https://etherscan.io/address/0x5175b2806a72f5c6553a8d32a6ecbb1a33cdd51d">0x5175b2806a72f5c6553a8d32a6ecbb1a33cdd51d</a></li>
+    <li>"Free the unicorns!": <a href="https://etherscan.io/tx/0x208bff05bc2d315dacf29d958390cfc25ad8429a379413d48ef575ff4770035f">tx 0x208bff05…</a></li>
+    <li>"Revolution cost recouping &amp; bounty": <a href="https://etherscan.io/tx/0xfa1df1087adf1292cd168e62f290cff48c6ddb476e85800c6591649c4f09a9e2">tx 0xfa1df108…</a>, 5 ETH to the proposer</li>
+    <li>The 5 ETH leaves: <a href="https://etherscan.io/tx/0x3711a1de064626c1ae689c36a6a5e0a8a0a3c87ffd26f1e89397ac5f46862c14">tx 0x3711a1de…</a>, September 19, 2017</li>
+    <li>Roulette attempt: <a href="https://etherscan.io/tx/0x0b747f2298456a29d2c5c18dbb00e7b38cbee58457bf7444338138fd64f2ec40">tx 0x0b747f22…</a>, September 11, 2017</li>
+  </ul></details>
+</article>
+
+<article class="card chap tilt-r" id="chapter-7">
+  <span class="num">Chapter 7 · 2017 to 2019</span>
+  <h2>🌙 The quiet years</h2>
+  <p>The Grinder became shorthand. An ethereum.org thread in August 2017 joked about a hidden meat grinder, and JosefJ proposed a "reverse grinder" that would resurrect unicorns for charity. Security researchers used the Meat contracts as test subjects. By 2019, holding Unicorn Meat was listed as proof of being an Ethereum OG.</p>
+  <details class="rcpt"><summary>🧾 Receipts</summary><ul>
+    <li><a href="https://github.com/ethereum/ethereum-org/issues/648">ethereum-org issue #648</a>, August 24, 2017</li>
+    <li><a href="https://github.com/christoftorres/Osiris/blob/master/results/zeus_comparison.csv">Osiris security benchmark</a>, September 10, 2018</li>
+    <li><a href="https://github.com/JosefJ/OG-auth">JosefJ/OG-auth</a>, March 10, 2019</li>
+  </ul></details>
+</article>
+
+<article class="card chap tilt-l" id="chapter-8">
+  <span class="num">Chapter 8 · Summer 2025</span>
+  <h2>🔥 The Meatiny</h2>
+  <p>Nine years on, webtrue.eth picked up the playbook. On <time datetime="2025-06-28">June 28, 2025</time> a new proposal appeared with a familiar name: "Free the Unicorn!" The Meatiny proposal followed two days later. On <time datetime="2025-07-07">July 7, 2025</time> they executed, and the Association changed hands for the third time.</p>
+  <p>This time the new owner finished the job. 100 million Unicorn Meat were minted as a fixed supply, the contract was renounced so nobody can mint again, and the token was wrapped as w🍖 so the meat could finally trade. On August 2, 2025, 10% of the supply was airdropped to Unicorn holders and the seven original grinders.</p>
+  <div class="game" id="g-meatiny">
+    <span class="tag">PLAY · YOU ARE WEBTRUE.ETH · SUMMER 2025</span>
+    <h3>Pull off the Meatiny</h3>
+    <noscript><p>This mini game needs JavaScript. The story and all facts on this page do not.</p></noscript>
+  </div>
+  <details class="rcpt"><summary>🧾 Receipts</summary><ul>
+    <li>"Free the Unicorn!": <a href="https://etherscan.io/tx/0x5064e324bd93e811d035ed352d0e2632ff30b15ada341fecff8df9780a07474b">tx 0x5064e324…</a>, June 28, 2025</li>
+    <li>The Meatiny proposal: <a href="https://etherscan.io/tx/0x78b92f3952e72e4714fdb4124da6bb367fad03b77c46e71b4f73045d0c78e1c4">tx 0x78b92f39…</a>, June 30, 2025</li>
+    <li><a href="https://etherscan.io/tx/0x7e10256cb3be5c28170592724594f223f299911730b84ce5a94834c84e279823">Mint of 100 million</a> and <a href="https://etherscan.io/tx/0x974a2c588199c1d245d704b9a184aee66c19f3c056afec869bd786f94e75b71c">renouncement</a></li>
+    <li>Wrapped Unicorn Meat (w🍖): <a href="https://etherscan.io/token/0xDFA208BB0B811cFBB5Fa3Ea98Ec37Aa86180e668">0xDFA208BB0B811cFBB5Fa3Ea98Ec37Aa86180e668</a></li>
+    <li><a href="https://etherscan.io/tx/0x319d9228ebc030efbbfef122ddf8323ce8ae0220ecc37907c8072aa7aa0268d6">Airdrop</a>, August 2, 2025</li>
+  </ul></details>
+</article>
+
+<section class="card w" id="hall">
+  <h2 style="font-size:clamp(28px,7.5vw,40px)">🏆 Your Hall of Fame entry</h2>
+  <p id="hallText">Play the four chapters above to earn your rank among the Unicorn Killers.</p>
+  <div class="row" style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="btn pink" id="shareBtn" href="https://x.com/intent/post?text=I%20just%20played%20the%20history%20of%20the%20Unicorn%20Meat%20Grinder%2C%20Ethereum%27s%202016%20April%20Fools%20DAO.%20%F0%9F%A6%84%E2%9A%99%EF%B8%8F%F0%9F%8D%96&url=https%3A%2F%2Funicornmeateth.com%2Fstory" target="_blank" rel="noopener">Share on X</a>
+    <button class="btn white" id="resetBtn" type="button">Start over</button>
+  </div>
+</section>
+
+<h2 class="sec-h stroke" id="coups">Three coups, one playbook</h2>
+<section class="card" aria-labelledby="coups">
+  <p>Buy a unicorn. File a proposal. Wait a week. Win unopposed. It worked in 2016, 2017 and 2025.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Coup</th><th>Who</th><th>Proposal</th><th>What they took</th></tr></thead>
+    <tbody>
+      <tr><td>The Hijack, April 2016</td><td>Piper Merriam</td><td>"Hijack the Meat Grinders Association"</td><td>Ownership of the DAO. No ETH.</td></tr>
+      <tr><td>The Revolution, September 2017</td><td>Anonymous wallet 0x5175b280…</td><td>"Free the unicorns!" and "Revolution cost recouping &amp; bounty"</td><td>All 9 unicorns in the Grinder and the 5 ETH.</td></tr>
+      <tr><td>The Meatiny, July 2025</td><td>webtrue.eth</td><td>"Free the Unicorn!" and the Meatiny proposal</td><td>Control. Minted 100 million, then renounced the contract.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<h2 class="sec-h stroke" id="timeline">Timeline</h2>
+<section class="card w" aria-labelledby="timeline">
+  <ol class="tl">
+    <li class="yr">2015</li>
+    <li><time datetime="2015-07-30">Jul 30</time><span>Ethereum mainnet launches.</span></li>
+    <li><time datetime="2015-11-03">Nov 3</time><span>MistCoin, the first token in the Ethereum Wallet.</span></li>
+    <li><time datetime="2015-12-03">Dec 3</time><span>avsa's Mist D.A.O. votes with MistCoin.</span></li>
+    <li><time datetime="2015-12-23">Dec 23</time><span>ethereum.org publishes the Shareholder Association tutorial the Grinder grew from.</span></li>
+    <li class="yr">2016</li>
+    <li><time datetime="2016-02-11">Feb 11</time><span>Foundation Tip Jar and Unicorns 🦄 are deployed.</span></li>
+    <li><time datetime="2016-02-13">Feb 13</time><span>avsa drafts approve-and-call, the pattern the Grinder runs on.</span></li>
+    <li><time datetime="2016-02-15">Feb 15</time><span>The Ethereum Wallet starts showing Unicorns to everyone.</span></li>
+    <li><time datetime="2016-03-20">Mar 20</time><span>Grinder code begins from the MyToken template.</span></li>
+    <li><time datetime="2016-03-24">Mar 24</time><span>Mainnet deployment. avsa grinds unicorn #1 for 1,140.375 🍖.</span></li>
+    <li><time datetime="2016-03-25">Mar 25</time><span>Proposal #0 passes. avsa puts 5 ETH in the DAO.</span></li>
+    <li><time datetime="2016-04-01">Apr 1</time><span>The announcement. Two grinds. Piper files "Hijack the Meat Grinders Association."</span></li>
+    <li><time datetime="2016-04-08">Apr 8</time><span>Piper takes ownership of the DAO and tweets his laugh.</span></li>
+    <li><time datetime="2016-04">April</time><span>avsa posts "A Coup has happened in this space" to r/ethereum.</span></li>
+    <li><time datetime="2016-05-14">May 14</time><span>The jackpot grind: 1,611.111 🍖.</span></li>
+    <li><time datetime="2016-06-17">Jun 17</time><span>The DAO is hacked.</span></li>
+    <li><time datetime="2016-06-20">Jun 20</time><span>avsa proposes a DAO refund contract based on the Grinder.</span></li>
+    <li><time datetime="2016-07-10">Jul 10</time><span>4byte.directory registers grindUnicorns.</span></li>
+    <li><time datetime="2016-07-31">Jul 31</time><span>Unicorn #8, the last grind for nine years.</span></li>
+    <li><time datetime="2016-09-14">Sep 14</time><span>The Mist wallet learns to say "grindUnicorns."</span></li>
+    <li class="yr">2017</li>
+    <li><time datetime="2017-01-25">Jan 25</time><span>A unicorn is sent straight into the Grinder. No meat comes out.</span></li>
+    <li><time datetime="2017-02-04">Feb 4</time><span>TokenTrader links the Grinder announcement.</span></li>
+    <li><time datetime="2017-08-25">Aug 25</time><span>A "reverse grinder" is proposed on ethereum.org.</span></li>
+    <li><time datetime="2017-09-12">Sep 12</time><span>"Free the unicorns!" and the bounty proposal are filed.</span></li>
+    <li><time datetime="2017-09-19">Sep 19</time><span>The Revolution: 9 unicorns and 5 ETH leave the Grinder.</span></li>
+    <li class="yr">2018 to 2019</li>
+    <li><time datetime="2018-05-21">May 21, 2018</time><span>The Ethereum Wallet stops auto-adding Unicorns.</span></li>
+    <li><time datetime="2019-03-10">Mar 10, 2019</time><span>Unicorn Meat is listed as an Ethereum OG credential.</span></li>
+    <li class="yr">2025</li>
+    <li><time datetime="2025-06-28">Jun 28</time><span>"Free the Unicorn!" is filed.</span></li>
+    <li><time datetime="2025-07-07">Jul 7</time><span>The Meatiny: third takeover, 100 million minted, contract renounced.</span></li>
+    <li><time datetime="2025-08-02">Aug 2</time><span>Airdrop to Unicorn holders and the original grinders.</span></li>
+  </ol>
+</section>
+
+<h2 class="sec-h stroke" id="faq">Lore check</h2>
+<section class="card faq" aria-labelledby="faq">
+  <h3>What is Unicorn Meat?</h3>
+  <p>An Ethereum token created on March 24, 2016 by Alex Van de Sande of the Ethereum Foundation. It was made by grinding Unicorns, the Foundation Tip Jar's donation tokens, and was announced as an April Fools joke on April 1, 2016.</p>
+  <h3>Did Piper Merriam take 5 ETH from the Grinder?</h3>
+  <p>No. Piper took ownership of the DAO on April 8, 2016 with a proposal that moved 0 ETH. The 5 ETH stayed in the contract until September 19, 2017, when a different, anonymous wallet claimed it.</p>
+  <h3>How many unicorns were ground?</h3>
+  <p>Eight in 2016, by seven wallets, for 9,224.570 Unicorn Meat. One grind went through a wallet contract, so many counts miss it.</p>
+  <h3>How many times was the DAO taken over?</h3>
+  <p>Three: Piper Merriam in April 2016, an anonymous wallet in September 2017, and webtrue.eth in July 2025. Each proposal passed unopposed.</p>
+  <h3>Was this the first quadratic voting DAO on Ethereum?</h3>
+  <p>It is the earliest known one. Votes were weighted by the square root of what the voter paid, and each no vote counted four times, on mainnet in March 2016.</p>
+  <h3>Did the Grinder matter during The DAO hack?</h3>
+  <p>Yes, as a design. On June 20, 2016 avsa proposed a refund contract for DAO holders that he described as a simplified version of the unicorn meat grinder.</p>
+  <h3>Can more Unicorn Meat be minted?</h3>
+  <p>No. After the 2025 takeover, 100 million were minted and the contract was renounced. The supply is fixed, and the token trades wrapped as w🍖.</p>
+</section>
+
+<section class="card w" id="next">
+  <h2 style="font-size:clamp(28px,7.5vw,40px)">Still grinding</h2>
+  <p>The story is not over. The Unicorn Killers Hall of Fame that avsa sketched in 2016 is being built, and the Grinder itself is being prepared to reopen.</p>
+  <p><a class="btn" href="/grinder-association">Visit the Grinder</a> <a class="btn pink" href="/swap">Get w🍖</a> <a class="btn white" href="/pitch-deck">See the deck</a></p>
+</section>
+
+</div>
+</main>
+
+<footer><div class="wrap">
+  <p>🦄⚙️🍖</p>
+  <p>Every fact on this page traces to an Ethereum transaction, a GitHub commit, or a public post from the time. A plain text version for machines is at <a href="/llms-full.txt">/llms-full.txt</a>.</p>
+  <p><a href="/">unicornmeateth.com</a> · <a href="https://x.com/UnicornMeatETH">@UnicornMeatETH</a> · <a href="https://ethereumhistory.com/contract/0xED6aC8de7c7CA7e3A22952e09C2a2A1232DDef9A">EthereumHistory</a></p>
+</div></footer>
+
+<script>
+(function(){
+'use strict';
+var KEY='um_story_v1', S={grind:0,hijack:false,raid:false,meatiny:false};
+try{var saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved&&typeof saved==='object')for(var k in S)if(k in saved)S[k]=saved[k];}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function $(id){return document.getElementById(id);}
+function el(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
+function fmt(n){return n.toLocaleString('en-US',{minimumFractionDigits:3,maximumFractionDigits:3});}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+var HIST=[1140.375,1069.256,1120.689,1063.057,1611.111,1058.513,1128.062,1033.507];
+
+function hud(){
+  var map={grind:S.grind>0,hijack:S.hijack,raid:S.raid,meatiny:S.meatiny},n=0;
+  for(var k in map){$('b-'+k).classList.toggle('on',!!map[k]);if(map[k])n++;}
+  var ranks=['Tourist','Unicorn Tipper','Evil Etherean','Grinder Associate','Unicorn Killer, First Class'];
+  $('hudText').textContent=n===4?'All 4 chapters played. Rank: '+ranks[4]:n+' of 4 chapters played';
+  var t=n===0?'Play the four chapters above to earn your rank among the Unicorn Killers.':
+    'Rank: <strong>'+ranks[n]+'</strong>. Badges: '+n+' of 4.'+(S.grind?' Best grind: <strong>'+fmt(S.grind)+' 🍖</strong>, which would rank #'+rank(S.grind)+' of 9 against the real grinders of 2016.':'');
+  $('hallText').innerHTML=t;
+  var txt='I played the history of the Unicorn Meat Grinder, Ethereum\'s 2016 April Fools DAO. Rank: '+ranks[n]+(S.grind?'. Best grind: '+fmt(S.grind)+' 🍖':'')+' 🦄⚙️🍖';
+  $('shareBtn').href='https://x.com/intent/post?text='+encodeURIComponent(txt)+'&url='+encodeURIComponent('https://unicornmeateth.com/story');
+}
+function rank(v){return HIST.filter(function(h){return h>v;}).length+1;}
+
+/* generic step game */
+function stepGame(rootId,steps,onDone){
+  var root=$(rootId),i=0,say=el('p','say'),stats=el('div','stats'),row=el('div','row'),log=el('div','log');
+  say.setAttribute('aria-live','polite');
+  root.appendChild(stats);root.appendChild(say);root.appendChild(row);root.appendChild(log);
+  var state={};
+  function setStats(o){stats.innerHTML='';for(var k in o){stats.appendChild(el('div','', '<b>'+o[k]+'</b>'+k));}}
+  function addLog(t){log.appendChild(el('div','',t));log.scrollTop=log.scrollHeight;}
+  function show(){
+    var s=steps[i];row.innerHTML='';say.innerHTML=s.say;
+    if(s.stats)setStats(s.stats);
+    if(s.build)s.build(row,state);
+    if(s.wait){var d=0,b=el('button','btn','Wait…');b.disabled=true;row.appendChild(b);
+      var iv=setInterval(function(){d++;b.textContent='Day '+d+' of 7 · votes against: 0';if(d>=7){clearInterval(iv);next();}},420);return;}
+    var btn=el('button','btn'+(s.pink?' pink':''),s.btn);btn.type='button';
+    btn.onclick=function(){if(s.log)addLog(typeof s.log==='function'?s.log(state):s.log);next();};
+    row.appendChild(btn);
+  }
+  function next(){i++;if(i>=steps.length){i=0;log.innerHTML='';}if(steps[i].done){if(steps[i].stats)setStats(steps[i].stats);onDone(state);}show();}
+  show();
+}
+
+/* 1. grind */
+(function(){
+  var root=$('g-grind');
+  var belt=el('div','belt','🦄 <span class="g">⚙️</span> 🍖'),bits=el('div','bits'),big=el('div','big mono','?'),say=el('p','say','You hold 1 Unicorn. Approve the Grinder, then press the button. Ten block hashes will decide your luck.');
+  say.setAttribute('aria-live','polite');
+  for(var j=0;j<10;j++)bits.appendChild(el('i','','·'));
+  var row=el('div','row'),btn=el('button','btn','grindUnicorns(1)');btn.type='button';row.appendChild(btn);
+  root.appendChild(belt);root.appendChild(bits);root.appendChild(big);root.appendChild(say);root.appendChild(row);
+  var tbody=document.querySelector('#grinds tbody'),youRow=null;
+  function leaderboard(v){
+    if(youRow)youRow.remove();
+    youRow=el('tr','you','<td>★</td><td>Today</td><td>You</td><td class="n">'+fmt(v)+'</td>');
+    tbody.insertBefore(youRow,tbody.lastElementChild);
+  }
+  if(S.grind){big.textContent=fmt(S.grind)+' 🍖';say.textContent='Your best grind so far. Grind again to chase the 1,611.111 jackpot.';leaderboard(S.grind);}
+  btn.onclick=function(){
+    btn.disabled=true;belt.classList.remove('go');void belt.offsetWidth;belt.classList.add('go');
+    var r=0,k=0,cells=bits.children;
+    for(var c=0;c<10;c++){cells[c].textContent='·';cells[c].className='';}
+    var iv=setInterval(function(){
+      var bit=Math.random()<.5?1:0;if(bit)r+=Math.pow(2,k);
+      cells[k].textContent=bit;cells[k].className=bit?'one':'';k++;
+      if(k===10){clearInterval(iv);if(r<1)r=1;
+        var meat=Math.round((900+102400/r)*1000)/1000;
+        big.textContent=fmt(meat)+' 🍖';
+        var rk=rank(meat),msg='Your number: '+r+'. Payout: 900 + 102,400 ÷ '+r+' = '+fmt(meat)+' meat. ';
+        msg+=meat>1611.111?'You beat the 2016 jackpot. The whole herd salutes you.':rk===1?'Top of the board.':'That would rank #'+rk+' of 9 against the real grinders.';
+        say.textContent=msg;
+        if(meat>S.grind){S.grind=meat;save();}
+        leaderboard(S.grind);hud();btn.disabled=false;btn.textContent='Grind another 🦄';
+      }
+    },110);
+  };
+})();
+
+/* 2. hijack */
+stepGame('g-hijack',[
+  {say:'April 1, 2016. The Grinder DAO owns itself, and any proposal that clears a quorum of 50 passes after a week. You own no unicorns.',stats:{'Unicorns':0,'ETH spent':'0','DAO owner':'Itself'},btn:'Buy 1 Unicorn from the Tip Jar (2.014 ETH)',log:'Donated 2.014 ETH to the Tip Jar. Received 1 Unicorn.'},
+  {say:'You hold 1 Unicorn, so you can make proposals. Name yours. The real one is filled in for you.',stats:{'Unicorns':1,'ETH spent':'2.014','DAO owner':'Itself'},
+    build:function(row,st){var l=el('label','','Proposal title');l.setAttribute('for','hijackTitle');var inp=el('input');inp.type='text';inp.id='hijackTitle';inp.maxLength=60;inp.value=st.title||'Hijack the Meat Grinders Association';inp.oninput=function(){st.title=inp.value;};st.title=inp.value;var w=el('div');w.style.width='100%';w.appendChild(l);w.appendChild(inp);row.appendChild(w);},
+    btn:'File proposal: transferOwnership(me)',log:function(st){return 'Proposal #1 filed: "'+esc(st.title||'Hijack the Meat Grinders Association')+'". ETH requested: 0.';}},
+  {say:'Now vote. In this DAO a vote counts for more the more you pay, by square root, and the gas you attach counts as payment. Slide the gas limit up.',
+    build:function(row,st){var w=el('div');w.style.width='100%';var l=el('label','','Gas limit');l.setAttribute('for','gasRange');var r=el('input');r.type='range';r.id='gasRange';r.min=100000;r.max=4712000;r.step=1000;r.value=st.gas||248000;var out=el('p','mono');
+      function upd(){st.gas=+r.value;var loud=Math.sqrt(st.gas*20e9);out.innerHTML='Gas: <strong>'+(+r.value).toLocaleString('en-US')+'</strong> · vote loudness: <strong>'+Math.round(loud).toLocaleString('en-US')+'</strong> · quorum needed: 50';}
+      r.oninput=upd;upd();w.appendChild(l);w.appendChild(r);w.appendChild(out);row.appendChild(w);},
+    btn:'Vote yes',log:function(st){return 'Voted yes with a gas limit of '+(st.gas||248000).toLocaleString('en-US')+'. Piper used 4,712,000.';}},
+  {say:'The debate period is 10,000 minutes, about a week. A fifth of the herd voting no would stop you. avsa is on vacation.',wait:true},
+  {say:'Seven days, zero votes against. The proposal can be executed by anyone. That includes you.',btn:'executeProposal(1)',pink:true,log:'Executed April 8, 2016, 20:59 UTC. Ownership transferred.'},
+  {done:true,say:'<span class="win">You own the Unicorn Meat Grinder Association. ETH taken: 0. The 5 ETH is still inside.</span><br>Eleven minutes later the real Piper tweeted "Moooohahahahahahaha."',stats:{'Unicorns':1,'ETH spent':'2.014','DAO owner':'You'},btn:'Play again'}
+],function(){S.hijack=true;save();hud();});
+
+/* 3. raid */
+stepGame('g-raid',[
+  {say:'September 11, 2017. You hunt old contracts for forgotten ETH. First target: a roulette casino deployed in August 2015 that picks numbers from predictable block data.',stats:{'Unicorns':0,'ETH':'0.000','Net':'0.000'},btn:'Attack the roulette contract',log:'Two attempts with 1.1 ETH each. Both ran out of gas. Nothing won.'},
+  {say:'No luck at the casino. But there is a DAO from 2016 holding 5 ETH and 9 unicorns, and its owner has not touched it in 17 months.',stats:{'Unicorns':0,'ETH':'0.000','Net':'0.000'},btn:'Buy 1 Unicorn (2.015 ETH)',log:'Sent 2.015 ETH to the Tip Jar on September 12, 2017. Received 1 Unicorn.'},
+  {say:'One unicorn is all it takes to propose. Start with the animals.',stats:{'Unicorns':1,'ETH':'-2.015','Net':'-2.015'},btn:'File "Free the unicorns!"',log:'Proposal #2 filed: the DAO approves you to move its Unicorns.'},
+  {say:'Now the money. Give it an honest name.',btn:'File "Revolution cost recouping & bounty"',log:'Proposal #3 filed: send 5 ETH to the proposer.'},
+  {say:'Vote yes on both with a big gas limit, then wait out the week. Will the owner show up?',wait:true},
+  {say:'Nobody came. Execute the first proposal and open the gates.',btn:'Execute #2 and free the unicorns',pink:true,log:'September 19, 2017: all 9 unicorns walk out of the Grinder.',stats:{'Unicorns':1,'ETH':'-2.015','Net':'-2.015'}},
+  {say:'Nine unicorns are yours. Twenty minutes later, the bounty.',stats:{'Unicorns':10,'ETH':'-2.015','Net':'-2.015'},btn:'Execute #3 and claim the bounty',pink:true,log:'5 ETH sent from the Association to you. Its balance is now 0.'},
+  {done:true,say:'<span class="win">The Revolution is complete: 10 unicorns and a profit of 2.985 ETH.</span><br>The real wallet moved everything to a second address a month later and was never identified.',stats:{'Unicorns':10,'ETH':'+5.000','Net':'+2.985'},btn:'Play again'}
+],function(){S.raid=true;save();hud();});
+
+/* 4. meatiny */
+stepGame('g-meatiny',[
+  {say:'June 28, 2025. The Grinder has sat silent for eight years. Its token can still be minted without limit by whoever controls the DAO. You hold a Unicorn.',stats:{'Supply':'9,224.570','Mintable':'Forever','Tradable':'No'},btn:'File "Free the Unicorn!"',log:'June 28, 2025: proposal filed with a name the Grinder has heard before.'},
+  {say:'Two days later, the main event.',btn:'File the Meatiny proposal',log:'June 30, 2025: the Meatiny proposal is filed.'},
+  {say:'The same week-long wait as 2016 and 2017. The same rules. Will anyone object this time?',wait:true},
+  {say:'July 7, 2025. Unopposed, for the third time in the Grinder\'s history.',btn:'Execute the Meatiny',pink:true,log:'July 7, 2025: executed. You control the Grinder.'},
+  {say:'You could mint forever. Instead, pick a number and stop.',btn:'Mint 100,000,000 Unicorn Meat',log:'100 million minted as the final supply.',stats:{'Supply':'9,224.570','Mintable':'By you','Tradable':'No'}},
+  {say:'Now the part no earlier coup dared: give up the power you just took.',stats:{'Supply':'100,000,000','Mintable':'By you','Tradable':'No'},btn:'Renounce the contract 🔥',pink:true,log:'Contract renounced. Nobody can mint again, including you.'},
+  {say:'One last step. The 2016 token predates the standards modern wallets expect.',stats:{'Supply':'100,000,000','Mintable':'Never','Tradable':'No'},btn:'Wrap it as w🍖',log:'Wrapped Unicorn Meat is live.'},
+  {done:true,say:'<span class="win">The Meatiny is complete. A joke from 2016 has a fixed supply, no owner, and a market.</span><br>On August 2, 2025, 10% was airdropped to Unicorn holders and the seven original grinders.',stats:{'Supply':'100,000,000','Mintable':'Never','Tradable':'Yes'},btn:'Play again'}
+],function(){S.meatiny=true;save();hud();});
+
+$('resetBtn').onclick=function(){S={grind:0,hijack:false,raid:false,meatiny:false};save();location.hash='';location.reload();};
+hud();
+})();
+</script>
+</body>
+</html>

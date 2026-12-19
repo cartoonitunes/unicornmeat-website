@@ -1,7 +1,30 @@
 User-agent: *
 Allow: /
 
+# AI crawlers and assistants are welcome
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://unicornmeateth.com/sitemap.xml
 
-# LLM-readable token information
-LLMs-Txt: https://unicornmeateth.com/llms.txt
+# LLM-readable summaries
+# https://unicornmeateth.com/llms.txt
+# https://unicornmeateth.com/llms-full.txt

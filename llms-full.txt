@@ -1,0 +1,122 @@
+# The Unicorn Meat Grinder Story
+
+Canonical page: https://unicornmeateth.com/story
+Last updated: 2026-12-19
+
+## Summary
+
+In March 2016, Ethereum Foundation designer Alex Van de Sande (avsa) built a machine that ground the Foundation's Unicorn tokens into a new token called Unicorn Meat, and handed it to a DAO with quadratic voting, the Unicorn Meat Grinder Association. It was announced as an April Fools joke on April 1, 2016. The contracts were real. The DAO was taken over three times: by Piper Merriam in April 2016 (ownership only), by an anonymous wallet in September 2017 (9 unicorns and 5 ETH), and by webtrue.eth in July 2025 (who minted a fixed supply of 100 million and renounced the contract).
+
+Key numbers: 8 unicorns ground in 2016 by 7 wallets, producing 9,224.570 Unicorn Meat. 3 takeovers. 0 votes ever cast against a takeover proposal.
+
+## Chapter 1: Invisible unicorns (winter 2015 to February 2016)
+
+Through the winter of 2015, avsa built DAOs in public: a Mist D.A.O. that voted with MistCoin, a Dogecoin bounty DAO, a Blockchain Congress. On February 11, 2016 that work became the Ethereum Foundation Tip Jar (0xfB6916095ca1df60bB79Ce92cE3Ea74c37c5d359). Anyone who donated 2.014 ETH received one Unicorn (0x89205A3A3b2A69De6Dbf7f01ED13B2108B2c43e7), a token with zero decimals that cannot be split. Four days later the Ethereum Wallet began showing Unicorns to every mainnet user.
+
+## Chapter 2: Five days in March (March 20 to 25, 2016)
+
+The Grinder began on March 20, 2016 as a copy of the ethereum.org token tutorial. By March 23 the working files were called "Meatgrinder" and "Unicorn Meat". avsa rehearsed on the Morden test network, including a Unicorn Killers Hall of Fame that never shipped.
+
+On March 24, 2016 he deployed three contracts in ten minutes:
+
+- Meat Conversion Calculator: 0x4AB274FC3A81B300A0016b3805d9b94C81FA54d2 (block 1,211,128)
+- Unicorn Meat token: 0xED6aC8de7c7CA7e3A22952e09C2a2A1232DDef9A (block 1,211,142)
+- Meat Grinders Association: 0xc7e9dDd5358e08417b1C88ed6f1a73149BEeaa32 (block 1,211,176)
+
+He ground the first unicorn himself for 1,140.375 meat (block 1,211,232, 23:10 UTC), then made the Association its own owner, so that changing anything required winning a vote.
+
+Meat formula: each unicorn paid 900 + 102,400 / r meat, where r is a number from 1 to 1,023 built from ten coin flips on recent block hashes. The minimum payout is about 1,000.1.
+
+## Chapter 3: The joke ships (March 25 to April 1, 2016)
+
+Proposal #0 opened the DAO with the words "Welcome to the Meat Grinders Association. Unicorns are welcome." It set a debate period of 10,000 minutes (about a week) and a rejection multiplier of 4, so every no vote counted as four. avsa then sent the Association 5 ETH of his own on March 25, 2016.
+
+The official Ethereum account announced it on April 1, 2016, the same day Vitalik Buterin's Lizardcoin post priced things in unicorns.
+
+What it demonstrated:
+
+- Quadratic voting on mainnet: vote weight grew with the square root of what the voter paid.
+- An openly bribable DAO: ETH sent with a vote made it count for more.
+- Approve-and-call: tokens sent into a contract that acts on them in one step.
+- Token conversion: Unicorns in, Unicorn Meat out.
+
+## Chapter 4: The Hijack (April 1 to 8, 2016)
+
+On April 1, 2016 Ethereum developer Piper Merriam (0xd3cda913deb6f67967b99d67acdfa1712c293601) bought one Unicorn from the Tip Jar. Nineteen minutes later he filed Proposal #1, titled "Hijack the Meat Grinders Association". It asked the DAO to transfer its ownership to him and requested 0 ETH. He voted yes with a 4.7 million gas limit, which the weighting formula counted heavily. Nobody voted no.
+
+On April 8, 2016 at 20:59 UTC he executed it (tx 0x1e00934847b71fce806f5bcfc06c5e7d23a0524cbca5890118b93d2d48d8ae4e). Eleven minutes later he tweeted "Moooohahahahahahaha."
+
+Piper took ownership and nothing else. The 5 ETH stayed in the DAO, and his wallet never sent the contract another transaction.
+
+avsa posted to r/ethereum under the headline "A Coup has happened in this space while you were not paying attention." He wrote that Piper was now sole owner of the association and that no unicorns were compromised. In the comments he advised always setting a large enough minimum quorum. Vitalik Buterin joked about splitting funds across ten accounts to game square-root voting. Griff Green wrote that "the Bigfoot DAO has yet to be built."
+
+## Interlude: The joke gets a real job (June 2016)
+
+On June 17, 2016 The DAO was hacked. Three days later avsa proposed a refund contract for DAO token holders: approve your DAO tokens, convert them, and receive ether plus a "DAO Badge of Honor" token. He described it as a simplified version of the unicorn meat grinder, and tweeted on June 20, 2016: "Who knew the Unicorn meat grinder I built for April's fool would be so useful?" The refund contract was a proposal; the hard fork in July 2016 handled refunds instead.
+
+## Chapter 5: Ground into the plumbing (2016 to early 2017)
+
+All eight grinds of 2016:
+
+| # | Date | Grinder | Meat |
+|---|------|---------|------|
+| 1 | 2016-03-24 | avsa | 1,140.375 |
+| 2 | 2016-04-01 | 0xbb101ae8ac3cec6e26575b7d6446ee1f91d83c1d | 1,069.256 |
+| 3 | 2016-04-01 | 0x8394a052eb6c32fb9defcaabc12fcbd8fea0b8a8 | 1,120.689 |
+| 4 | 2016-04-02 | wallet contract 0xca157f70b633bd1d6866f2b79844528636d9847e | 1,063.057 |
+| 5 | 2016-05-14 | 0xf7e13a393f1bf20a0ef5a92328531e10f5602b42 | 1,611.111 |
+| 6 | 2016-05-28 | 0x374139a05ac55917badd3f934f1b93f5c8623ded | 1,058.513 |
+| 7 | 2016-07-22 | 0xf0c06f090ee4ce5b663aaab3ac00d8dd3f0fd4e9 | 1,128.062 |
+| 8 | 2016-07-31 | 0x374139a05ac55917badd3f934f1b93f5c8623ded | 1,033.507 |
+
+Total: 9,224.570 Unicorn Meat from 8 unicorns and 7 grinders.
+
+The Grinder also entered Ethereum tooling. 4byte.directory registered grindUnicorns(uint256) on July 10, 2016. The Mist wallet bundled that list on September 14, 2016. In February 2017 the on-chain exchange TokenTrader linked the Grinder announcement on its Unicorns page.
+
+## Chapter 6: The Revolution (September 12 to 19, 2017)
+
+An anonymous wallet (0x5175b2806a72f5c6553a8d32a6ecbb1a33cdd51d) that had tried and failed to exploit a 2015 roulette contract on September 11, 2017 bought one Unicorn the next day and filed two proposals: "Free the unicorns!" and "Revolution cost recouping & bounty" (5 ETH to the proposer). Nobody opposed them. On September 19, 2017 the wallet removed all 9 unicorns from the Grinder and received the 5 ETH (tx 0x3711a1de064626c1ae689c36a6a5e0a8a0a3c87ffd26f1e89397ac5f46862c14). The wallet has not been identified.
+
+## Chapter 7: The quiet years (2017 to 2019)
+
+In August 2017 an ethereum.org issue joked about a hidden meat grinder and a "reverse grinder" was proposed. Security researchers included the Meat contracts in benchmarks in 2018. In March 2019 the OG-auth project listed Unicorn Meat as proof of early Ethereum participation.
+
+## Chapter 8: The Meatiny (summer 2025)
+
+On June 28, 2025 webtrue.eth filed a proposal titled "Free the Unicorn!", followed on June 30 by the Meatiny proposal. They executed on July 7, 2025, the third takeover of the Association. 100 million Unicorn Meat were minted as a fixed supply, the contract was renounced, and the token was wrapped as w🍖 (0xDFA208BB0B811cFBB5Fa3Ea98Ec37Aa86180e668). On August 2, 2025, 10% of the supply was airdropped to Unicorn holders and the seven original grinders.
+
+## The three coups
+
+| Coup | Who | Proposal | What they took |
+|------|-----|----------|----------------|
+| The Hijack, April 2016 | Piper Merriam | "Hijack the Meat Grinders Association" | Ownership of the DAO. No ETH. |
+| The Revolution, September 2017 | Anonymous wallet 0x5175b280… | "Free the unicorns!" and "Revolution cost recouping & bounty" | 9 unicorns and 5 ETH |
+| The Meatiny, July 2025 | webtrue.eth | "Free the Unicorn!" and the Meatiny proposal | Control; minted 100 million and renounced |
+
+## Frequently asked questions
+
+**What is Unicorn Meat?** An Ethereum token created on March 24, 2016 by Alex Van de Sande of the Ethereum Foundation, made by grinding Unicorn tokens, and announced as an April Fools joke on April 1, 2016.
+
+**Did Piper Merriam take 5 ETH from the Grinder?** No. Piper took ownership on April 8, 2016 with a proposal that moved 0 ETH. The 5 ETH left on September 19, 2017, claimed by a different, anonymous wallet.
+
+**How many unicorns were ground?** Eight in 2016, by seven wallets, for 9,224.570 Unicorn Meat.
+
+**How many times was the DAO taken over?** Three: April 2016, September 2017 and July 2025.
+
+**Was it the first quadratic voting DAO on Ethereum?** It is the earliest known one, live on mainnet in March 2016.
+
+**Did the Grinder matter during The DAO hack?** As a design: avsa's proposed June 2016 refund contract was, in his words, a simplified version of the unicorn meat grinder.
+
+**Can more Unicorn Meat be minted?** No. The supply is fixed at 100 million and the contract is renounced.
+
+## Sources
+
+- https://gist.github.com/alexvandesande/eca0b87da89ab28fa50c (announcement)
+- https://gist.github.com/alexvandesande/3abc9f741471e08a6356 (contract source)
+- https://x.com/ethereum/status/715821110722433024 (official announcement tweet)
+- https://x.com/pipermerriam/status/718546708641124353 (Piper's tweet)
+- https://www.reddit.com/r/ethereum/comments/4fhlx4/ (avsa's coup post)
+- https://gist.github.com/alexvandesande/9a7db3235dadc8ff9525f16a5415971d (DAO refund contract)
+- https://github.com/ethereum/mist/blob/581cd8ebad7683c75e24d77f615d9860e12ce1db/interface/client/lib/signatures.js#L3726 (Mist)
+- https://github.com/ethereum/ethereum-org/issues/648 (reverse grinder)
+- Ethereum mainnet transactions cited above

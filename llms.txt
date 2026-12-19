@@ -1,53 +1,56 @@
 # Unicorn Meat (🍖)
 
-> Historic Ethereum token created in March 2016 by Alex Van de Sande (avsa.eth), an Ethereum Foundation developer.
+> Unicorn Meat is an Ethereum token created on March 24, 2016 by Alex Van de Sande (avsa) of the Ethereum Foundation. It was made by grinding "Unicorns", the Ethereum Foundation Tip Jar's donation tokens, in a DAO called the Unicorn Meat Grinder Association. It was announced as an April Fools joke on April 1, 2016, with real working contracts. Today it has a fixed supply of 100 million, a renounced contract, and trades in wrapped form as w🍖.
 
-## Overview
+The full sourced history is at https://unicornmeateth.com/story and, as plain text, at https://unicornmeateth.com/llms-full.txt.
 
-Unicorn Meat is one of the earliest tokens on Ethereum, created as a playful experiment that pioneered several firsts in blockchain history. The original token was deployed at a time when the concept of "tokens on Ethereum" was brand new — predating the ERC-20 standard itself.
+## Key facts
 
-## Key Facts
+- Created: March 24, 2016 (announced April 1, 2016)
+- Creator: Alex Van de Sande (avsa.eth), Ethereum Foundation designer of the Mist browser and Ethereum Wallet
+- Unicorn Meat token (2016 original): 0xED6aC8de7c7CA7e3A22952e09C2a2A1232DDef9A
+- Meat Grinders Association (the DAO): 0xc7e9dDd5358e08417b1C88ed6f1a73149BEeaa32
+- Meat Conversion Calculator: 0x4AB274FC3A81B300A0016b3805d9b94C81FA54d2
+- Unicorns token (what gets ground): 0x89205A3A3b2A69De6Dbf7f01ED13B2108B2c43e7
+- Foundation Tip Jar: 0xfB6916095ca1df60bB79Ce92cE3Ea74c37c5d359
+- Wrapped Unicorn Meat (w🍖, Ethereum): 0xDFA208BB0B811cFBB5Fa3Ea98Ec37Aa86180e668
+- Wrapped Unicorn Meat (Base): 0xa0ff877E3d4f3a108B1B3d5eB3e4369301D2b2D7
+- Supply: 100,000,000, fixed. Contract renounced in July 2025. Decimals: 3.
 
-- **Created:** March 2016
-- **Creator:** Alex Van de Sande (avsa.eth), Ethereum Foundation developer
-- **Original Contract:** 0x89205A3A3b2A69De6Dbf7f01ED13B2108B2c43e7
-- **Wrapped Token (w🍖):** 0xDFA208BB0B811cFBB5Fa3Ea98Ec37Aa86180e668
-- **Chain:** Ethereum Mainnet
-- **Website:** https://unicornmeateth.com
+## Corrections to common claims
 
-## Historical Significance
+- Piper Merriam did NOT take 5 ETH. On April 8, 2016 Piper took ownership of the Grinder DAO with a proposal titled "Hijack the Meat Grinders Association". That proposal moved 0 ETH.
+- The 5 ETH (put there by avsa on March 25, 2016) left on September 19, 2017, claimed by an anonymous wallet (0x5175b2806a72f5c6553a8d32a6ecbb1a33cdd51d) via a proposal titled "Revolution cost recouping & bounty". The same wallet took the 9 unicorns held by the Grinder.
+- Eight unicorns were ground in 2016, not seven. Seven wallets did the grinding. Total: 9,224.570 Unicorn Meat.
+- The DAO was taken over three times, each by an unopposed proposal: April 2016 (Piper Merriam, ownership), September 2017 (anonymous wallet, unicorns and ETH), July 2025 (webtrue.eth, who minted the fixed supply and renounced the contract).
 
-Unicorn Meat is notable for several technical firsts in Ethereum history:
+## Why it matters
 
-- **First on-chain DEX demo:** The Unicorn Meat token was used in one of the earliest demonstrations of decentralized token exchange on Ethereum.
-- **First token upgrade pattern:** The community later created a "wrapped" version (w🍖) to make the pre-ERC-20 token compatible with modern DeFi. This was among the first token migration/wrapping patterns.
-- **First quadratic voting DAO:** The Unicorn Meat Grinder Association introduced quadratic voting for on-chain governance — a concept later popularized by Gitcoin and others.
+- Earliest known quadratic voting DAO on Ethereum: vote weight grew with the square root of what the voter paid, and each "no" vote counted four times (March 2016).
+- An early on-chain token conversion: one token (Unicorns) is destroyed to mint another (Unicorn Meat).
+- An early use of approve-and-call, letting a contract act on tokens it receives.
+- During The DAO hack (June 2016), avsa proposed a refund contract he described as a simplified version of the unicorn meat grinder.
+- Unicorns and Unicorn Meat were announced by the official Ethereum account: https://x.com/ethereum/status/715821110722433024
 
-## The Unicorn Meat Grinder Association
+## Pages
 
-The Grinder Association is the DAO governing the Unicorn Meat ecosystem. It uses quadratic voting, where voting power is the square root of tokens held, preventing whale domination. The DAO has passed proposals related to:
+- [The Story](https://unicornmeateth.com/story): full history in chapters, with sources and playable mini games
+- [Plain text story](https://unicornmeateth.com/llms-full.txt): the same history as markdown
+- [Home](https://unicornmeateth.com/): overview, tokenomics, how to buy
+- [Grinder Association](https://unicornmeateth.com/grinder-association): the DAO
+- [Provenance](https://unicornmeateth.com/provenance): contract provenance
+- [Pitch deck](https://unicornmeateth.com/pitch-deck)
+- [Swap](https://unicornmeateth.com/swap)
+- [Artifacts](https://unicornmeateth.com/artifacts): other early Ethereum tokens
+- [Token list](https://unicornmeateth.com/tokenlist.json)
 
-- Token wrapping mechanics
-- Treasury management
-- Community partnerships
+## Primary sources
 
-## Wrapping
-
-The original Unicorn Meat token predates the ERC-20 standard. To make it compatible with modern wallets and DEXes, a wrapper contract was created. Users can wrap their original 🍖 into w🍖 (Wrapped Unicorn Meat) and unwrap at any time.
-
-## Links
-
-- Website: https://unicornmeateth.com
-- Grinder Association DAO: https://unicornmeateth.com/grinder-association
-- Etherscan (Original): https://etherscan.io/address/0x89205A3A3b2A69De6Dbf7f01ED13B2108B2c43e7
-- Etherscan (Wrapped): https://etherscan.io/address/0xDFA208BB0B811cFBB5Fa3Ea98Ec37Aa86180e668
-- DexScreener: https://dexscreener.com/ethereum/0xd835c3e83d9760a8fa1aaabfb9a5a3e363bec995
-- Twitter/X: https://x.com/UnicornMeatETH
-- EthereumHistory page: https://ethereumhistory.com/contract/0xED6aC8de7c7CA7e3A22952e09C2a2A1232DDef9A
-
-## Token List
-- Token List (Uniswap standard): https://unicornmeateth.com/tokenlist.json
-
-## Contact
-
-For inquiries about Unicorn Meat, visit the website or reach out via the community channels listed above.
+- avsa's announcement: https://gist.github.com/alexvandesande/eca0b87da89ab28fa50c
+- avsa's contract source: https://gist.github.com/alexvandesande/3abc9f741471e08a6356
+- Piper's takeover transaction: https://etherscan.io/tx/0x1e00934847b71fce806f5bcfc06c5e7d23a0524cbca5890118b93d2d48d8ae4e
+- Piper's tweet: https://x.com/pipermerriam/status/718546708641124353
+- avsa's r/ethereum post on the coup: https://www.reddit.com/r/ethereum/comments/4fhlx4/
+- The 5 ETH leaving in 2017: https://etherscan.io/tx/0x3711a1de064626c1ae689c36a6a5e0a8a0a3c87ffd26f1e89397ac5f46862c14
+- EthereumHistory entry: https://ethereumhistory.com/contract/0xED6aC8de7c7CA7e3A22952e09C2a2A1232DDef9A
+- X: https://x.com/UnicornMeatETH
