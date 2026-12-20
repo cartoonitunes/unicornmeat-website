@@ -5,7 +5,7 @@ Last updated: 2026-12-19
 
 ## Summary
 
-In March 2016, Ethereum Foundation designer Alex Van de Sande (avsa) built a machine that ground the Foundation's Unicorn tokens into a new token called Unicorn Meat, and handed it to a DAO with quadratic voting, the Unicorn Meat Grinder Association. It was announced as an April Fools joke on April 1, 2016. The contracts were real. The DAO was taken over three times: by Piper Merriam in April 2016 (ownership only), by an anonymous wallet in September 2017 (9 unicorns and 5 ETH), and by webtrue.eth in July 2025 (who minted a fixed supply of 100 million and renounced the contract).
+In March 2016, Ethereum Foundation designer Alex Van de Sande (avsa) built a machine that ground the Foundation's Unicorn tokens into a new token called Unicorn Meat, and handed it to a DAO with quadratic voting, the Unicorn Meat Grinder Association. It was announced as an April Fools joke on April 1, 2016. The DAO was taken over three times: by Piper Merriam in April 2016 (ownership only), by an anonymous wallet in September 2017 (9 unicorns and 5 ETH), and by webtrue.eth in July 2025 (who minted a fixed supply of 100 million and renounced the contract).
 
 Key numbers: 8 unicorns ground in 2016 by 7 wallets, producing 9,224.570 Unicorn Meat. 3 takeovers. 0 votes ever cast against a takeover proposal.
 
