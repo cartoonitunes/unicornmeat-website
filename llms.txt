@@ -22,7 +22,7 @@ The full sourced history is at https://unicornmeateth.com/story and, as plain te
 - Piper Merriam did NOT take 5 ETH. On April 8, 2016 Piper took ownership of the Grinder DAO with a proposal titled "Hijack the Meat Grinders Association". That proposal moved 0 ETH.
 - The 5 ETH (put there by avsa on March 25, 2016) left on September 19, 2017, claimed by an anonymous wallet (0x5175b2806a72f5c6553a8d32a6ecbb1a33cdd51d) via a proposal titled "Revolution cost recouping & bounty". The same wallet took the 9 unicorns held by the Grinder.
 - Eight unicorns were ground in 2016, not seven. Seven wallets did the grinding. Total: 9,224.570 Unicorn Meat.
-- The DAO was taken over three times, each by an unopposed proposal: April 2016 (Piper Merriam, ownership), September 2017 (anonymous wallet, unicorns and ETH), July 2025 (webtrue.eth, who minted the fixed supply and renounced the contract).
+- The DAO was taken over once. Piper Merriam took ownership in April 2016 and his address still owns it. Two later proposals passed unopposed without changing the DAO's owner: September 2017 (an anonymous wallet had the DAO send out its unicorns and ETH) and July 2025 (webtrue.eth had the DAO hand over ownership of the Unicorn Meat token, then minted the fixed supply and renounced the token contract).
 
 ## Why it matters
 

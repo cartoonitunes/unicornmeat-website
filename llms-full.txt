@@ -5,9 +5,9 @@ Last updated: 2026-12-19
 
 ## Summary
 
-In March 2016, Ethereum Foundation designer Alex Van de Sande (avsa) built a machine that ground the Foundation's Unicorn tokens into a new token called Unicorn Meat, and handed it to a DAO with quadratic voting, the Unicorn Meat Grinder Association. It was announced as an April Fools joke on April 1, 2016. The DAO was taken over three times: by Piper Merriam in April 2016 (ownership only), by an anonymous wallet in September 2017 (9 unicorns and 5 ETH), and by webtrue.eth in July 2025 (who minted a fixed supply of 100 million and renounced the contract).
+In March 2016, Ethereum Foundation designer Alex Van de Sande (avsa) built a machine that ground the Foundation's Unicorn tokens into a new token called Unicorn Meat, and handed it to a DAO with quadratic voting, the Unicorn Meat Grinder Association. It was announced as an April Fools joke on April 1, 2016. Piper Merriam took over the DAO in April 2016 (ownership only) and his address still owns it. Two later proposals passed unopposed without changing that: in September 2017 an anonymous wallet had the DAO send out its 9 unicorns and 5 ETH, and in July 2025 webtrue.eth had it hand over ownership of the Unicorn Meat token, then minted a fixed supply of 100 million and renounced the token contract.
 
-Key numbers: 8 unicorns ground in 2016 by 7 wallets, producing 9,224.570 Unicorn Meat. 3 takeovers. 0 votes ever cast against a takeover proposal.
+Key numbers: 8 unicorns ground in 2016 by 7 wallets, producing 9,224.570 Unicorn Meat. 1 takeover of the DAO. 3 unopposed proposals that changed its history. 0 votes ever cast against any of them.
 
 ## Chapter 1: Invisible unicorns (winter 2015 to February 2016)
 
@@ -83,15 +83,15 @@ In August 2017 an ethereum.org issue joked about a hidden meat grinder and a "re
 
 ## Chapter 8: The Meatiny (summer 2025)
 
-On June 28, 2025 webtrue.eth filed a proposal titled "Free the Unicorn!", followed on June 30 by the Meatiny proposal. They executed on July 7, 2025, the third takeover of the Association. 100 million Unicorn Meat were minted as a fixed supply, the contract was renounced, and the token was wrapped as w🍖 (0xDFA208BB0B811cFBB5Fa3Ea98Ec37Aa86180e668). On August 2, 2025, 10% of the supply was airdropped to Unicorn holders and the seven original grinders.
+On June 28, 2025 webtrue.eth filed a proposal titled "Free the Unicorn!", followed on June 30 by the Meatiny proposal. They executed on July 7, 2025. Piper Merriam remained the owner of the Association; the proposal transferred ownership of the Unicorn Meat token. 100 million Unicorn Meat were minted as a fixed supply, the contract was renounced, and the token was wrapped as w🍖 (0xDFA208BB0B811cFBB5Fa3Ea98Ec37Aa86180e668). On August 2, 2025, 10% of the supply was airdropped to Unicorn holders and the seven original grinders.
 
-## The three coups
+## Three proposals, one playbook
 
-| Coup | Who | Proposal | What they took |
+| Event | Who | Proposal | What it took |
 |------|-----|----------|----------------|
-| The Hijack, April 2016 | Piper Merriam | "Hijack the Meat Grinders Association" | Ownership of the DAO. No ETH. |
-| The Revolution, September 2017 | Anonymous wallet 0x5175b280… | "Free the unicorns!" and "Revolution cost recouping & bounty" | 9 unicorns and 5 ETH |
-| The Meatiny, July 2025 | webtrue.eth | "Free the Unicorn!" and the Meatiny proposal | Control; minted 100 million and renounced |
+| The Hijack, April 2016 | Piper Merriam | "Hijack the Meat Grinders Association" | Ownership of the DAO, which Piper still holds. No ETH. |
+| The Revolution, September 2017 | Anonymous wallet 0x5175b2806a72f5c6553a8d32a6ecbb1a33cdd51d | "Free the unicorns!" and "Revolution cost recouping & bounty" | 9 unicorns and 5 ETH |
+| The Meatiny, July 2025 | webtrue.eth | "Free the Unicorn!" and the Meatiny proposal | Ownership of the Unicorn Meat token; minted 100 million, then renounced it |
 
 ## Frequently asked questions
 
@@ -101,7 +101,7 @@ On June 28, 2025 webtrue.eth filed a proposal titled "Free the Unicorn!", follow
 
 **How many unicorns were ground?** Eight in 2016, by seven wallets, for 9,224.570 Unicorn Meat.
 
-**How many times was the DAO taken over?** Three: April 2016, September 2017 and July 2025.
+**How many times was the DAO taken over?** Once. Piper Merriam took ownership of the DAO in April 2016 and his address still owns it. Two later proposals passed unopposed without changing who owns it: in September 2017 an anonymous wallet had the DAO send out its 9 unicorns and 5 ETH, and in July 2025 webtrue.eth had it hand over ownership of the Unicorn Meat token, then minted a fixed supply of 100 million and renounced the token contract.
 
 **Was it the first quadratic voting DAO on Ethereum?** It is the earliest known one, live on mainnet in March 2016.
 
